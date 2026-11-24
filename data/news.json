@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-23T13:28+09:00",
+ "updated": "2026-11-24T13:19+09:00",
  "items": [
+  {
+   "id": "molit-95092637",
+   "date": "2026-11-24",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "공공주택 공급 실행력 높인다 「공공주택 특별법」 하위법령 개정안 입법예고",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092637",
+   "src": "molit"
+  },
   {
    "id": "seoul-470845",
    "date": "2026-11-23",
@@ -9,6 +19,16 @@
    "dept": "도시공간본부 도시계획과",
    "title": "도시계획위원회 제2차 소위원회 및 제3차 재생분과위원회 개최결과",
    "url": "https://www.seoul.go.kr/news/news_report.do#view/470845",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-470925",
+   "date": "2026-11-23",
+   "time": "06:02",
+   "org": "서울특별시",
+   "dept": "주택실 주거정비과",
+   "title": "서울시, 3년 6개월 걸리던 정비사업 조합설립 최단 4개월여 만에… '공정촉진' 성과",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/470925",
    "src": "seoul"
   },
   {
