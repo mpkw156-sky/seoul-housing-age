@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-26T21:46+09:00",
+ "updated": "2026-11-29T21:06+09:00",
  "items": [
+  {
+   "id": "seoul-471243",
+   "date": "2026-11-27",
+   "time": "06:20",
+   "org": "서울특별시",
+   "dept": "여성가족실 저출생담당관",
+   "title": "치솟는 전월세 속 단비 된 서울시 주거비 지원…주거비 부담 큰 출산가구 40% 감소",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/471243",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-471224",
+   "date": "2026-11-27",
+   "time": "05:01",
+   "org": "서울특별시",
+   "dept": "도시공간본부 도시계획과",
+   "title": "제14차 신속통합기획 수권분과위원회 및 제3차 재정비 분과위원회 개최결과",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/471224",
+   "src": "seoul"
+  },
   {
    "id": "molit-95092654",
    "date": "2026-11-26",
