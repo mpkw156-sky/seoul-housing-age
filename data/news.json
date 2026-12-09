@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-08T08:51+09:00",
+ "updated": "2026-12-10T01:56+09:00",
  "items": [
+  {
+   "id": "molit-95092717",
+   "date": "2026-12-09",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "전세사기피해자등 472건 추가 결정",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092717",
+   "src": "molit"
+  },
+  {
+   "id": "seoul-471853",
+   "date": "2026-12-08",
+   "time": "07:37",
+   "org": "서울특별시",
+   "dept": "도시공간본부 신속통합기획과",
+   "title": "북악산 자락 노후주거지, 경관 살리고 규제풀어 재개발 활로 열다 서울시, 정릉동 898-16 일대 신속통합기획 확정",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/471853",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-471847",
+   "date": "2026-12-08",
+   "time": "07:30",
+   "org": "서울특별시",
+   "dept": "주택실 건축기획과",
+   "title": "서울시, 규제 완화로 역세권 주택공급 확대… 시흥·온수역 2,247세대 추진",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/471847",
+   "src": "seoul"
+  },
   {
    "id": "seoul-471781",
    "date": "2026-12-07",
