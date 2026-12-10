@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-10T01:56+09:00",
+ "updated": "2026-12-11T03:27+09:00",
  "items": [
+  {
+   "id": "seoul-471953",
+   "date": "2026-12-10",
+   "time": "09:34",
+   "org": "서울특별시",
+   "dept": "기후환경본부 친환경건물과",
+   "title": "“에너지 아끼고 쓰레기 줄였다” 서울시, 2026년 저탄소건물·친환경실천 우수아파트 선정·시상",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/471953",
+   "src": "seoul"
+  },
+  {
+   "id": "molit-95092723",
+   "date": "2026-12-10",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "주택공급 통합지원센터 개소·민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092723",
+   "src": "molit"
+  },
   {
    "id": "molit-95092717",
    "date": "2026-12-09",
