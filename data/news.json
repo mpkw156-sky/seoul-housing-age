@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:34+09:00",
+ "updated": "2026-12-12T04:46+09:00",
  "items": [
   {
    "id": "seoul-472012",
@@ -9,6 +9,16 @@
    "dept": "주택실 공공주택과",
    "title": "제6차 공공주택통합심의위원회 개최결과",
    "url": "https://www.seoul.go.kr/news/news_report.do#view/472012",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-472042",
+   "date": "2026-12-11",
+   "time": "03:08",
+   "org": "서울특별시",
+   "dept": "주택실 모아주택과",
+   "title": "市, 사업성 높여 개발 사각지대 해소…연희동 모아타운 550세대 공급 추진",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472042",
    "src": "seoul"
   },
   {
