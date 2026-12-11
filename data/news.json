@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-11T03:27+09:00",
+ "updated": "2026-12-11T12:34+09:00",
  "items": [
+  {
+   "id": "seoul-472012",
+   "date": "2026-12-11",
+   "time": "10:15",
+   "org": "서울특별시",
+   "dept": "주택실 공공주택과",
+   "title": "제6차 공공주택통합심의위원회 개최결과",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472012",
+   "src": "seoul"
+  },
+  {
+   "id": "molit-95092725",
+   "date": "2026-12-11",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "주거복지사, 공인중개사도 이웃 지키는 복지 안전망 역할 수행한다",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092725",
+   "src": "molit"
+  },
   {
    "id": "seoul-471953",
    "date": "2026-12-10",
