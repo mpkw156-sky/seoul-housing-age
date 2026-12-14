@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-14T02:56+09:00",
+ "updated": "2026-12-15T04:31+09:00",
  "items": [
+  {
+   "id": "seoul-472135",
+   "date": "2026-12-14",
+   "time": "02:16",
+   "org": "서울특별시",
+   "dept": "여성가족실 양성평등담당관",
+   "title": "주거 침입 시도한 스토커, 가정폭력 가해자 현행범 체포…위기의 순간 빛난 '서울안심벨'",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472135",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-472080",
+   "date": "2026-12-12",
+   "time": "12:57",
+   "org": "서울특별시",
+   "dept": "기후환경본부 녹색에너지과",
+   "title": "서울시, 노후 아파트 1,188곳 정전 위험 평가 … 고위험군 정밀안전진단 지원",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472080",
+   "src": "seoul"
+  },
   {
    "id": "seoul-472066",
    "date": "2026-12-12",
@@ -9,6 +29,16 @@
    "dept": "도시공간본부 도시계획과",
    "title": "제4차 재생 분과위원회 및 제15차 신속통합기회 수권분과 위원회 개최결과",
    "url": "https://www.seoul.go.kr/news/news_report.do#view/472066",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-472086",
+   "date": "2026-12-12",
+   "time": "01:02",
+   "org": "서울특별시",
+   "dept": "",
+   "title": "경의선숲길에서 한강까지, 일상을 잇는 주거단지…신수동 250 일대 신속통합기획 확정",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472086",
    "src": "seoul"
   },
   {
