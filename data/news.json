@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-15T04:31+09:00",
+ "updated": "2026-12-15T16:43+09:00",
  "items": [
+  {
+   "id": "seoul-472186",
+   "date": "2026-12-15",
+   "time": "08:03",
+   "org": "서울특별시",
+   "dept": "도시공간본부 도시공간전략과",
+   "title": "서울시. 도시·주택분야 512건 심의성과… 주택공급 속도 높이고‘직주락’도시 조성",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472186",
+   "src": "seoul"
+  },
+  {
+   "id": "molit-95092738",
+   "date": "2026-12-15",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "“내게 맞는 주거복지 정책, 한자리에서 만나세요” ··· 16일 「2026 대한민국 주거복지 페스타」 개최",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092738",
+   "src": "molit"
+  },
+  {
+   "id": "molit-95092737",
+   "date": "2026-12-15",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "’27년 표준지·표준주택 공시가격(안), 16일부터 열람",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092737",
+   "src": "molit"
+  },
   {
    "id": "seoul-472135",
    "date": "2026-12-14",
