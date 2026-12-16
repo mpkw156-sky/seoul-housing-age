@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-15T16:43+09:00",
+ "updated": "2026-12-16T13:46+09:00",
  "items": [
+  {
+   "id": "seoul-472293",
+   "date": "2026-12-16",
+   "time": "11:19",
+   "org": "서울특별시",
+   "dept": "도시공간본부 신속통합기획과",
+   "title": "인왕산 자락, 성곽과 어울리는 행촌동 210-2 일대 신속통합기획 확정",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472293",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-472259",
+   "date": "2026-12-16",
+   "time": "08:56",
+   "org": "서울특별시",
+   "dept": "도시공간본부 토지관리과",
+   "title": "서울시, 토지거래허가 실거주 확인 휴대전화로 간편하게 가능해진다",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472259",
+   "src": "seoul"
+  },
   {
    "id": "seoul-472186",
    "date": "2026-12-15",
