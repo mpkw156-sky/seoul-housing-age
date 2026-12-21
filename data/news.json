@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-20T18:30+09:00",
+ "updated": "2026-12-21T19:46+09:00",
  "items": [
+  {
+   "id": "seoul-472583",
+   "date": "2026-12-21",
+   "time": "09:18",
+   "org": "서울특별시",
+   "dept": "도시공간본부 신속통합기획과",
+   "title": "서울시, 신속통합기획 5년 노하우 담은 '신속통합기획 매뉴얼' 발간",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472583",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-472579",
+   "date": "2026-12-21",
+   "time": "09:13",
+   "org": "서울특별시",
+   "dept": "도시공간본부 도시계획과",
+   "title": "제4차 재정비 분과위원회 개최결과",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472579",
+   "src": "seoul"
+  },
+  {
+   "id": "molit-95092772",
+   "date": "2026-12-21",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "국토도시",
+   "title": "’27년 1기 신도시 특별정비구역 지정 가능물량 대폭 확대",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092772",
+   "src": "molit"
+  },
   {
    "id": "molit-95092764",
    "date": "2026-12-20",
