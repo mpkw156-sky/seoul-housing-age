@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-22T19:24+09:00",
+ "updated": "2026-12-23T19:19+09:00",
  "items": [
+  {
+   "id": "seoul-472761",
+   "date": "2026-12-23",
+   "time": "09:21",
+   "org": "서울특별시",
+   "dept": "도시공간본부 도시계획과",
+   "title": "도시계획위원회 제16차 신속통합기획 수권분과위원회 개최결과",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472761",
+   "src": "seoul"
+  },
+  {
+   "id": "molit-95092786",
+   "date": "2026-12-23",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "공실 공적임대주택, 입주기준 완화해 무주택자에게 신속히 공급 추진",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092786",
+   "src": "molit"
+  },
   {
    "id": "seoul-472699",
    "date": "2026-12-22",
