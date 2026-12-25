@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-24T19:36+09:00",
+ "updated": "2026-12-25T19:43+09:00",
  "items": [
+  {
+   "id": "seoul-472935",
+   "date": "2026-12-25",
+   "time": "06:18",
+   "org": "서울특별시",
+   "dept": "재난안전실 재난안전정책과",
+   "title": "오세훈 시장, 송파구 화재 피해 주민 긴급구호·주거 안정에 만전 당부",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472935",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-472914",
+   "date": "2026-12-25",
+   "time": "02:33",
+   "org": "서울특별시",
+   "dept": "주택실 모아주택과",
+   "title": "서울시, 강남 일원동·마포 성산동 1,587세대 공급…강남 단독주택지에 26층 아파트 허용",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472914",
+   "src": "seoul"
+  },
   {
    "id": "seoul-472879",
    "date": "2026-12-24",
