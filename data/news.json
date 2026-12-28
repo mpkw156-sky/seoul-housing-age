@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-25T19:43+09:00",
+ "updated": "2026-12-28T20:45+09:00",
  "items": [
+  {
+   "id": "seoul-472989",
+   "date": "2026-12-28",
+   "time": "01:21",
+   "org": "서울특별시",
+   "dept": "주택실 공동주택과",
+   "title": "서울시, 주택공급 가로막는 재초환 전면 재검토 촉구… 전국 재건축조합과 긴급 간담회",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472989",
+   "src": "seoul"
+  },
   {
    "id": "seoul-472935",
    "date": "2026-12-25",
@@ -9,6 +19,16 @@
    "dept": "재난안전실 재난안전정책과",
    "title": "오세훈 시장, 송파구 화재 피해 주민 긴급구호·주거 안정에 만전 당부",
    "url": "https://www.seoul.go.kr/news/news_report.do#view/472935",
+   "src": "seoul"
+  },
+  {
+   "id": "seoul-472929",
+   "date": "2026-12-25",
+   "time": "03:37",
+   "org": "서울특별시",
+   "dept": "주택실 부동산정책개발센터",
+   "title": "우리동네 아파트부터 오피스텔까지 공급·가격 한눈에… 서울시, 주택정보 7종 확대",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/472929",
    "src": "seoul"
   },
   {
