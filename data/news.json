@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-29T20:13+09:00",
+ "updated": "2026-12-30T19:53+09:00",
  "items": [
+  {
+   "id": "seoul-473123",
+   "date": "2026-12-30",
+   "time": "04:03",
+   "org": "서울특별시",
+   "dept": "주택실 공공주택과",
+   "title": "서울시, 국내 첫 영구임대 하계5단지 전국 최초 재정비 착공… '살고 싶은 임대주택' 시대 연다",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/473123",
+   "src": "seoul"
+  },
+  {
+   "id": "molit-95092819",
+   "date": "2026-12-30",
+   "time": "",
+   "org": "국토교통부",
+   "dept": "주택토지",
+   "title": "국민 주거안정을 위한 공적임대주택 공급에 속도를 낸다",
+   "url": "https://www.molit.go.kr/USR/NEWS/m_71/dtl.jsp?lcmspage=1&id=95092819",
+   "src": "molit"
+  },
+  {
+   "id": "seoul-473075",
+   "date": "2026-12-29",
+   "time": "05:27",
+   "org": "서울특별시",
+   "dept": "주택실 공공주택과",
+   "title": "서울시, 민간 도심복합개발사업 운영기준 마련… 주거중심형 세부기준 담아",
+   "url": "https://www.seoul.go.kr/news/news_report.do#view/473075",
+   "src": "seoul"
+  },
   {
    "id": "molit-95092814",
    "date": "2026-12-29",
